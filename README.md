@@ -28,3 +28,20 @@ Each tagged release from the **private admin panel repo** publishes:
 
 This repo **does not contain source code**.
 It is **only for CDN delivery** of compiled assets.
+
+
+---
+
+<div align="center">
+
+<a href="https://github.com/DataDack">
+<img src="https://raw.githubusercontent.com/IncepTools/brand/main/sponsor/sponsored-by-datadack-900.png#gh-light-mode-only" alt="Sponsored by DataDack" height="56">
+<img src="https://raw.githubusercontent.com/IncepTools/brand/main/sponsor/sponsored-by-datadack-dark-900.png#gh-dark-mode-only" alt="Sponsored by DataDack" height="56">
+</a>
+
+<sub>
+
+An <a href="https://github.com/IncepTools">IncepTools</a> project &middot; <a href="https://www.datadack.com">datadack.com</a> &middot; <a href="https://github.com/DataDack">github.com/DataDack</a>
+
+</sub>
+</div>

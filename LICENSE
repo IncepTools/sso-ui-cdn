@@ -1,0 +1,37 @@
+Copyright (c) 2026 IncepTools. All rights reserved.
+
+This repository contains COMPILED DISTRIBUTION ARTIFACTS of the IncepTools SSO
+OAuth UI. The source code is not published here and is not open source.
+
+PERMITTED
+
+  You may fetch, cache, mirror and serve these files for the purpose of
+  loading the IncepTools SSO OAuth UI in an application you are authorised to
+  operate, including through a public CDN such as jsDelivr. No further
+  permission is required for that use.
+
+NOT PERMITTED
+
+  Without prior written permission from IncepTools, you may not:
+
+    - modify, adapt, translate or create derivative works from these files;
+    - decompile, disassemble or otherwise reverse engineer them, except to
+      the extent that applicable law expressly permits despite this term;
+    - redistribute them as part of another product, or in a way that
+      represents them as your own work;
+    - remove or alter any copyright, trademark or attribution notice.
+
+NO WARRANTY
+
+  These files are provided "AS IS", without warranty of any kind, express or
+  implied, including but not limited to the warranties of merchantability,
+  fitness for a particular purpose and non-infringement. In no event shall
+  IncepTools be liable for any claim, damages or other liability arising from
+  or in connection with these files or their use.
+
+TRADEMARKS
+
+  "IncepTools" and "DataDack", and their logos, are trademarks. This notice
+  grants no right to use them.
+
+Questions about licensing: https://github.com/IncepTools/sso-ui-cdn/issues

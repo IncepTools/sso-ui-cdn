@@ -30,6 +30,19 @@ This repo **does not contain source code**.
 It is **only for CDN delivery** of compiled assets.
 
 
+
+## License
+
+**All rights reserved.** This repository publishes compiled distribution
+artifacts; the source is not open.
+
+You may fetch, cache, mirror and serve these files to load the IncepTools SSO
+OAuth UI in an application you are authorised to operate — including via a
+public CDN such as jsDelivr — with no further permission. You may not modify,
+reverse engineer or redistribute them as part of another product.
+
+See [LICENSE](LICENSE) for the full terms.
+
 ---
 
 <div align="center">
